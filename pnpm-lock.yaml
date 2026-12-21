@@ -111,14 +111,14 @@ importers:
     dependencies:
       isbot:
         specifier: ^5.2.2
-        version: 5.2.2
+        version: 5.2.6
 
 packages:
 
-  isbot@5.2.2:
-    resolution: {integrity: sha512-iQcBXcd+Rv/pkubRyGh2utW2j1oPG5hZY6TUhVPpqK4G+o3IbxpJNx04hgksjc/N7GK5pEorUxDeg31cFgEk/w==}
+  isbot@5.2.6:
+    resolution: {integrity: sha512-o2QvNgpEkbUBUiFaQ0rJyFV4ZArNNFalAFqbK0fKMLAs4icBnDYZQGpwF1jg4IkwlTE6DVcFSJBg9SnXS4fNWw==}
     engines: {node: '>=18'}
 
 snapshots:
 
-  isbot@5.2.2: {}
+  isbot@5.2.6: {}
